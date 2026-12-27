@@ -72,7 +72,47 @@ My first practice exercise is a basic HTTP server built with Node.js and its bui
 
 **Run the project**
 
-Open the first practice folder in your terminal and run:
-
 ```bash
 node server.js
+```
+
+Then open: `http://localhost:5000`
+
+## Repository Structure
+
+```text
+cohort-3.0-backend/
+├── README.md
+├── Day-1/
+│   ├── server.js
+│   └── package.json
+├── Day-2/
+└── ...
+```
+
+## Goals
+
+- Build a strong foundation in backend development.
+- Understand how servers and APIs work.
+- Gain practical experience with databases and backend tools.
+- Explore Generative AI through course projects when covered.
+- Improve problem-solving and debugging skills.
+- Maintain a clear, organized portfolio of hands-on work.
+
+## Learning Resources & Credits
+
+**Program:** Cohort 3.0
+
+I use the program's lessons and learning resources as guidance, then practice the concepts by writing, testing, and improving the code.
+
+---
+
+<div align="center">
+
+### Consistency • Learning • Building
+
+**Lal Chand Meghwal**
+
+*Backend Development | Cohort 3.0*
+
+</div>
