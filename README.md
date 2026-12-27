@@ -8,7 +8,7 @@
 
 ![Cohort 3.0](https://img.shields.io/badge/COHORT-3.0-6C63FF?style=for-the-badge)
 ![Backend Development](https://img.shields.io/badge/FOCUS-Backend%20Development-0A7EA4?style=for-the-badge)
-![Learning Journey](https://img.shields.io/badge/LEARNING-2027-16A34A?style=for-the-badge)
+![Learning Journey](https://img.shields.io/badge/LEARNING-2026-16A34A?style=for-the-badge)
 
 </div>
 
@@ -27,7 +27,7 @@ As the program progresses, I will add the topics and projects that are actually 
 ## My Learning Approach
 
 | Step | What I do |
-|---|---|
+| --- | --- |
 | **Learn** | Study concepts through course lessons and learning resources. |
 | **Understand** | Explore how and why each concept works. |
 | **Implement** | Write the code and complete hands-on exercises. |
@@ -41,7 +41,7 @@ Course lessons guide my learning. The code and practice shared here represent my
 The repository will grow based on the actual course curriculum and the projects I complete.
 
 | Area | Learning Focus |
-|---|---|
+| --- | --- |
 | Backend Development | Server-side programming, APIs, and application logic |
 | Node.js & JavaScript | Runtime fundamentals and practical JavaScript |
 | Databases | Data storage and database integration |
@@ -75,56 +75,4 @@ My first practice exercise is a basic HTTP server built with Node.js and its bui
 Open the first practice folder in your terminal and run:
 
 ```bash
-npm install
-npm start
-```
-
-Then open:
-
-```text
-http://localhost:5000
-```
-
-## Repository Structure
-
-All backend learning work will be maintained in this repository. New folders and projects will be added as the course progresses.
-
-```text
-cohort-3.0-backend/
-├── README.md
-├── Day-1/
-│   ├── server.js
-│   ├── package.json
-│   └── package-lock.json
-├── Day-2/
-└── ...
-```
-
-The structure above is an illustration and will be updated to match the actual folders and projects in the repository.
-
-## Goals
-
-- Build a strong foundation in backend development.
-- Understand how servers and APIs work.
-- Gain practical experience with databases and backend tools.
-- Explore Generative AI through course projects when covered.
-- Improve problem-solving and debugging skills.
-- Maintain a clear, organized portfolio of hands-on work.
-
-## Learning Resources & Credits
-
-**Program:** Cohort 3.0
-
-I use the program's lessons and learning resources as guidance, then practice the concepts by writing, testing, and improving the code. Course-provided material and external references will be credited where applicable.
-
----
-
-<div align="center">
-
-### Consistency • Learning • Building
-
-**Lal Chand Meghwal**
-
-*Backend Development | Cohort 3.0*
-
-</div>
+node server.js
